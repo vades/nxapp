@@ -74,6 +74,20 @@
       "linter": "eslint",
       "style": "css",
       "unitTestRunner": "vitest-angular"
+    },
+    "@nx/nest": {
+      "resource": {
+        "unitTestRunner": "none"
+      },
+      "module": {
+        "unitTestRunner": "none"
+      },
+      "controller": {
+        "unitTestRunner": "none"
+      },
+      "service": {
+        "unitTestRunner": "none"
+      }
     }
   }
 }
