@@ -21,6 +21,7 @@
       "@fe/core/*": ["apps/frontend-client/src/app/core/*"],
       "@fe/modules/*": ["apps/frontend-client/src/app/modules/*"],
       "@fe/ui/*": ["apps/frontend-client/src/app/ui/*"],
+      "@fe/env/*": ["apps/frontend-client/src/environments/*"],
 
       "@be/common/*": ["apps/backend-api/src/app/common/*"],
       "@be/shared/*": ["apps/backend-api/src/app/shared/*"],
