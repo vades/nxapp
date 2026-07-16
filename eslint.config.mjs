@@ -16,8 +16,8 @@ export default [
           enforceBuildableLibDependency: true,
           allow: [
             '^.*/eslint(\\.base)?\\.config\\.[cm]?[jt]s$',
-            '@fe/**',
-            '@be/**',
+            '^@fe/.*$',
+            '^@be/.*$',
           ],
           depConstraints: [
             {
