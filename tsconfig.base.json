@@ -13,6 +13,11 @@
     "lib": ["es2020", "dom"],
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
     "paths": {
       "@nxapp/shared-contracts": ["./libs/shared-contracts/src/index.ts"],
 
@@ -28,6 +33,11 @@
       "@be/core/*": ["apps/backend-api/src/app/core/*"],
       "@be/modules/*": ["apps/backend-api/src/app/modules/*"]
     }
+  },
+  "angularCompilerOptions": {
+    "strictTemplates": true,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true
   },
   "exclude": ["node_modules", "tmp"]
 }
