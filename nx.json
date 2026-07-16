@@ -75,6 +75,25 @@
       "style": "css",
       "unitTestRunner": "vitest-angular"
     },
+    "@nx/angular:component": {
+      "style": "css",
+      "skipTests": true
+    },
+    "@nx/angular:service": {
+      "skipTests": true
+    },
+    "@nx/angular:directive": {
+      "skipTests": true
+    },
+    "@nx/angular:pipe": {
+      "skipTests": true
+    },
+    "@nx/angular:guard": {
+      "skipTests": true
+    },
+    "@nx/angular:resolver": {
+      "skipTests": true
+    },
     "@nx/nest": {
       "resource": {
         "unitTestRunner": "none"

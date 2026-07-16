@@ -14,7 +14,18 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "paths": {
-      "@nxapp/shared-contracts": ["./libs/shared-contracts/src/index.ts"]
+      "@nxapp/shared-contracts": ["./libs/shared-contracts/src/index.ts"],
+
+      "@fe/common/*": ["apps/frontend-client/src/app/common/*"],
+      "@fe/shared/*": ["apps/frontend-client/src/app/shared/*"],
+      "@fe/core/*": ["apps/frontend-client/src/app/core/*"],
+      "@fe/modules/*": ["apps/frontend-client/src/app/modules/*"],
+      "@fe/ui/*": ["apps/frontend-client/src/app/ui/*"],
+
+      "@be/common/*": ["apps/backend-api/src/app/common/*"],
+      "@be/shared/*": ["apps/backend-api/src/app/shared/*"],
+      "@be/core/*": ["apps/backend-api/src/app/core/*"],
+      "@be/modules/*": ["apps/backend-api/src/app/modules/*"]
     }
   },
   "exclude": ["node_modules", "tmp"]
