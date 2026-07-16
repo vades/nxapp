@@ -21,17 +21,17 @@
     "paths": {
       "@nxapp/shared-contracts": ["./libs/shared-contracts/src/index.ts"],
 
-      "@fe/common/*": ["apps/frontend-client/src/app/common/*"],
-      "@fe/shared/*": ["apps/frontend-client/src/app/shared/*"],
-      "@fe/core/*": ["apps/frontend-client/src/app/core/*"],
-      "@fe/modules/*": ["apps/frontend-client/src/app/modules/*"],
-      "@fe/ui/*": ["apps/frontend-client/src/app/ui/*"],
-      "@fe/env/*": ["apps/frontend-client/src/environments/*"],
+      "@fe/common/*": ["./apps/frontend-client/src/app/common/*"],
+      "@fe/shared/*": ["./apps/frontend-client/src/app/shared/*"],
+      "@fe/core/*": ["./apps/frontend-client/src/app/core/*"],
+      "@fe/modules/*": ["./apps/frontend-client/src/app/modules/*"],
+      "@fe/ui/*": ["./apps/frontend-client/src/app/ui/*"],
+      "@fe/env/*": ["./apps/frontend-client/src/environments/*"],
 
-      "@be/common/*": ["apps/backend-api/src/app/common/*"],
-      "@be/shared/*": ["apps/backend-api/src/app/shared/*"],
-      "@be/core/*": ["apps/backend-api/src/app/core/*"],
-      "@be/modules/*": ["apps/backend-api/src/app/modules/*"]
+      "@be/common/*": ["./apps/backend-api/src/app/common/*"],
+      "@be/shared/*": ["./apps/backend-api/src/app/shared/*"],
+      "@be/core/*": ["./apps/backend-api/src/app/core/*"],
+      "@be/modules/*": ["./apps/backend-api/src/app/modules/*"]
     }
   },
   "angularCompilerOptions": {
